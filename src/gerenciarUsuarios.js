@@ -1,19 +1,23 @@
 const usuarios = [ 
 {
     nome: 'Matheus',
-    email: 'matheus@gospel.com'
+    email: 'matheus@gospel.com',
+    idade: 19
 },
 {
     nome: 'Marcos',
-    email: 'marcos@gospel.com'
+    email: 'marcos@gospel.com',
+    idade: 40
 },
 {
     nome: 'Lucas',
-    email: 'lucas@gospel.com'
+    email: 'lucas@gospel.com',
+    idade: 32
 },
 {
     nome: 'João',
-    email: 'joao@gospel.com'
+    email: 'joao@gospel.com',
+    idade: 43
 }
 ]
 
